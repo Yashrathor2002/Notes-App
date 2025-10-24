@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Notes App ✨</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>My Notes ✨</h1>
+        <div class="controls">
+          <input id="search" type="search" placeholder="Search notes..." />
+          <button id="newBtn">+ Add Note</button>
+          <button id="clearAll" class="ghost">Clear All</button>
+          <button id="exportBtn" class="ghost">Export</button>
+          <button id="themeToggle" class="theme-toggle">🌙</button>
+        </div>
+      </header>
+
+      <section id="editor" class="editor">
+        <input id="noteTitle" type="text" placeholder="Title (optional)" />
+        <textarea id="noteBody" placeholder="Write your thoughts..."></textarea>
+        <div style="text-align: right">
+          <button id="saveBtn">Save</button>
+          <button id="cancelBtn" class="ghost">Cancel</button>
+        </div>
+      </section>
+
+      <main>
+        <div id="grid" class="grid"></div>
+      </main>
+
+      <footer>✨ Notes saved in your browser | Dark mode supported</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
